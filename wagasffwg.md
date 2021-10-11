@@ -1,2 +1,1 @@
-Welcome to the wagas wiki!
-_[وقاص](Https://google.com=wagasffwg)_
+https://m.facebook.com
