@@ -1,0 +1,5 @@
+_wagasffwg_
+image::Google.com[wagasffwg]
+https://google.com[wagasffwg]
+*web*
+https://bing.com
