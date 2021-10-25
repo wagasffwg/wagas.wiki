@@ -1,5 +1,1 @@
-
-[وقاص](https://google.com)
-![wagasffwg](https://wagasffwg.com)
-**google**
-_wagasffwg_
+https://fb.com/wagasffwg/
