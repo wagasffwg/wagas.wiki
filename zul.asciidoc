@@ -10,3 +10,10 @@ https://google.com[متصفح ]
 
 https://bing.com[Bing]
 
+https://alkhadim.com[الخادم]
+
+https://gmail.com[Gmail]
+
+https://fb.com[fb.com]
+
+https://yahoo.com[Yahoo]
