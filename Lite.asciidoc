@@ -1,1 +1,11 @@
-[وقاص][google][Bing][facebook][Twitter](https://twitter.com)(https://m.facebook.com)(https://bing.com)(https://google.com)(https://wagasffwg.com)
+https://wagasffwg.com[وقاص]
+
+https://google.com[google]
+
+https://yahoo.com[اس ام اس]
+
+https://bing.com[Bing]
+
+https://twitter.com[Twitter]
+
+https://m.facebook.com[facebook]
