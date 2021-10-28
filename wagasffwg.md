@@ -1,1 +1,1 @@
-[Qw](wagasffwg)
+[وقاص](wagasffwggoogle)
