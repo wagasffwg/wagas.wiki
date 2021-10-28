@@ -1,1 +1,1 @@
-[wagasffwg](wikis)
+[wagasffwg](https://google.com)
