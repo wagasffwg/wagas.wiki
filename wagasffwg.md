@@ -1,1 +1,1 @@
-[وقاص](wagasffwggoogle)
+[wagasffwg](Wikis wagasffwg)
