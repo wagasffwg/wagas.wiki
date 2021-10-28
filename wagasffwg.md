@@ -1,1 +1,1 @@
-[wagasffwg](Wikis wagasffwg)
+[wagasffwg](wikis)
