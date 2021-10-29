@@ -1,1 +1,1 @@
-[wagasffwg.com](Google bing facebook twitter wagasffwg)
+[wagasffwg.com](Google bing facebook )
