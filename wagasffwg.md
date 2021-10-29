@@ -1,1 +1,1 @@
-[wagasffwg](Google.com)
+[wagasffwg](google.com bing.com facebook.com twitter.com)
