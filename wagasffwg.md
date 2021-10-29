@@ -1,1 +1,1 @@
-[wagasffwg](https://wagasffwg.com/wagas/wagasffwg/)
+[Google](https://google.com/wagasffwg/)
