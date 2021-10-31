@@ -11,5 +11,4 @@ export default function Navbar(wagasffwg) {https//wagasffwg.com}
         </ul>
       <button className="btn">BTN</button>
     </nav>
- (wagasffwg)
-{/wagasffwg}
+ 
