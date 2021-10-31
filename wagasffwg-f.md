@@ -1,0 +1,15 @@
+[wagasffwg](https://wagasffwg.com)
+import './Navbar.css'
+
+export default function Navbar(wagasffwg) {https//wagasffwg.com}
+  return (web)
+    <nav>
+      <ul className="list">
+          <li className="items">Home</li>
+          <li className="items">Services</li>
+          <li className="items">Contact</li>
+        </ul>
+      <button className="btn">BTN</button>
+    </nav>
+ (wagasffwg)
+{/wagasffwg}
