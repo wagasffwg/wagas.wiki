@@ -5,7 +5,7 @@ export default function Navbar(wagasffwg) {https//wagasffwg.com}
   return (web)
     <nav>
       <ul className="list">
-          <li className="items">Home</li>
+          <li className="items">Home</li>[wagasffwg](https://wagasffwg.com)
           <li className="items">Services</li>
           <li className="items">Contact</li>
         </ul>
