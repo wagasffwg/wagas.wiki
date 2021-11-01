@@ -1,8 +1,10 @@
-[ [https://google.com   
-                 bing.com                       
-                 twitter.com   
-              facebook.com        
-                           web.com            
-                 html.com   
-     |https://wagasffwg.com] 
- ]
+[                  [https://google.com   
+                 
+                 https://bing.com                       
+                 https://twitter.com   
+              https://facebook.com        
+                           https://web.com            
+                 https://html.com   
+     
+    |https://wagasffwg.com] 
+                         ]
