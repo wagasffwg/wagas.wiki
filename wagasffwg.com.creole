@@ -1,7 +1,5 @@
-//wagasffwg//
-[              [https://bing.com                                                                       
-       https://google.com                                                                         
-     https://facebook.com                                                                        ///wagasffwg// 
-              |wagasffwg 
-        ]                        
-     ]
+[     
+       [https://google.com                
+        
+   https://bing.com|wagasffwg.com]  
+  ]                                                                                                       
