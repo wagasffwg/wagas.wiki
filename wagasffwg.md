@@ -3,5 +3,4 @@
  https://wagas.com/wagasffwg/wagasffwg
  safh web
  wagasffwg(bahath)
-[wagasffwg](https://m.facebook.com/wagasffwg)
-[wagas](https//twitter/wagasffwg)
+https://mutasafih.com
