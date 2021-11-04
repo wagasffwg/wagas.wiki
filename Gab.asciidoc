@@ -1,0 +1,10 @@
+
+> https://yahoo.com[wagas]
+----
+https://wagasffwg.com
+----
+* https://bing.com[Bing]
+----
+https://wagasffwg.com[wagasffwg.com]
+----
+* https://wagasffwg.com[wagasffwg.com]
