@@ -9,6 +9,6 @@ open:web
      
  {https://t.co/RWbwogAItv}
 
-ops:wagasffwg@yahoo.com
+ops: wagasffwg@yahoo.com
 
-Editing:https://t.co/RWbwogAItv
+Editing: https://t.co/RWbwogAItv
