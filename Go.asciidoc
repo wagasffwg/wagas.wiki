@@ -1,6 +1,6 @@
 (wagas)/Editing/go
 
-http://wagasffwg
+https://github.com/wagasffwg/wagas/wiki/Go/_edit
  
 
 
