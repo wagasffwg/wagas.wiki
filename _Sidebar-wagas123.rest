@@ -1,18 +1,17 @@
-<br>
-*wagasffwg*
+**wagasffwg*
  1. Create a TXT record in your DNS configuration for the following hostname: _github-pages-challenge-wagasffwg.wagasffwg.com
 2. Use this code for the value of the TXT record: *wagasffwg*
-3. Wait until your DNS configuration changes. This could take up to 24 hours to propagate.
+3. Wait until your DNS configuration changes. This could take up to
   
-<br>
+
 
 
   <href="mailto:>
 
 
-(wagasffwg@yahoo.com)
-(wagasffwg@gmail.com) 
-</br>
+wagasffwg@yahoo.com
+wagasffwg@gmail.com
+
 
 
 
